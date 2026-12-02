@@ -4704,6 +4704,12 @@
     "websiteId": 2742391
   },
   {
+    "id": 209025,
+    "site_url": "https://www.viaggioinegitto.com/",
+    "goto_link": "https://twnfz.com/g/eyysga3bd45af0702a2771b63f26eb/",
+    "websiteId": 2742391
+  },
+  {
     "id": "blibli.com",
     "site_url": "https://www.blibli.com/home",
     "goto_link": "https://goeco.mobi/?token=CAYGyqxeipjcrYROJKKiL&url=https%3A%2F%2Fwww.blibli.com%2Fhome&sub1=chrome%20plugin%20elktop"
@@ -5019,11 +5025,6 @@
     "goto_link": "https://goeco.mobi/?token=CAYGyqxeipjcrYROJKKiL&url=https%3A%2F%2Fshopee.vn%2F&sub1=chrome%20plugin%20elktop"
   },
   {
-    "id": "hdbank.com.vn",
-    "site_url": "https://hdbank.com.vn/",
-    "goto_link": "https://goeco.mobi/?token=CAYGyqxeipjcrYROJKKiL&url=https%3A%2F%2Fhdbank.com.vn%2F&sub1=chrome%20plugin%20elktop"
-  },
-  {
     "id": "driver.greengsm.ph",
     "site_url": "https://driver.greengsm.ph/",
     "goto_link": "https://goeco.mobi/?token=CAYGyqxeipjcrYROJKKiL&url=https%3A%2F%2Fdriver.greengsm.ph%2F&sub1=chrome%20plugin%20elktop"
@@ -5077,11 +5078,6 @@
     "id": "amazon.com",
     "site_url": "https://amazon.com",
     "goto_link": "https://goeco.mobi/?token=CAYGyqxeipjcrYROJKKiL&url=https%3A%2F%2Famazon.com&sub1=chrome%20plugin%20elktop"
-  },
-  {
-    "id": "wps.com",
-    "site_url": "https://wps.com/",
-    "goto_link": "https://goeco.mobi/?token=CAYGyqxeipjcrYROJKKiL&url=https%3A%2F%2Fwps.com%2F&sub1=chrome%20plugin%20elktop"
   },
   {
     "id": "discovercars.com",
@@ -5197,6 +5193,11 @@
     "id": "goodmoneybygsb.com",
     "site_url": "https://goodmoneybygsb.com/",
     "goto_link": "https://goeco.mobi/?token=CAYGyqxeipjcrYROJKKiL&url=https%3A%2F%2Fgoodmoneybygsb.com%2F&sub1=chrome%20plugin%20elktop"
+  },
+  {
+    "id": "reelshort.com",
+    "site_url": "https://www.reelshort.com",
+    "goto_link": "https://goeco.mobi/?token=CAYGyqxeipjcrYROJKKiL&url=https%3A%2F%2Fwww.reelshort.com&sub1=chrome%20plugin%20elktop"
   },
   {
     "id": "100000",
