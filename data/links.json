@@ -4710,6 +4710,30 @@
     "websiteId": 2742391
   },
   {
+    "id": 207925,
+    "site_url": "https://www.footshop.ua/uk/",
+    "goto_link": "https://yjfca.com/g/7gjnyjr53w5af0702a278408c939b1/",
+    "websiteId": 2742391
+  },
+  {
+    "id": 202987,
+    "site_url": "https://tiki.vn/",
+    "goto_link": "https://dbnua.com/g/04nbqdk0va5af0702a27ecb85f07dc/",
+    "websiteId": 2742391
+  },
+  {
+    "id": 209023,
+    "site_url": "https://daddy-store.com.ua/",
+    "goto_link": "https://uuwgc.com/g/nivuprjwkc5af0702a271242f7bae3/",
+    "websiteId": 2742391
+  },
+  {
+    "id": 208099,
+    "site_url": "https://www.vpbanks.com.vn/",
+    "goto_link": "https://tywhh.com/g/vl7v17scrr5af0702a27266230ff59/",
+    "websiteId": 2742391
+  },
+  {
     "id": "blibli.com",
     "site_url": "https://www.blibli.com/home",
     "goto_link": "https://goeco.mobi/?token=CAYGyqxeipjcrYROJKKiL&url=https%3A%2F%2Fwww.blibli.com%2Fhome&sub1=chrome%20plugin%20elktop"
@@ -5200,28 +5224,53 @@
     "goto_link": "https://goeco.mobi/?token=CAYGyqxeipjcrYROJKKiL&url=https%3A%2F%2Fwww.reelshort.com&sub1=chrome%20plugin%20elktop"
   },
   {
+    "id": "amazon.ca",
+    "site_url": "http://amazon.ca/",
+    "goto_link": "https://goeco.mobi/?token=CAYGyqxeipjcrYROJKKiL&url=http%3A%2F%2Famazon.ca%2F&sub1=chrome%20plugin%20elktop"
+  },
+  {
+    "id": "popmart.com",
+    "site_url": "https://www.popmart.com/",
+    "goto_link": "https://goeco.mobi/?token=CAYGyqxeipjcrYROJKKiL&url=https%3A%2F%2Fwww.popmart.com%2F&sub1=chrome%20plugin%20elktop"
+  },
+  {
     "id": "100000",
     "site_url": "https://www.amazon.com",
     "goto_link": "https://amzn.to/4of3PRI"
   },
   {
-    "id": 203838,
-    "site_url": "https://innovarhome.com/",
-    "goto_link": "https://app.partnerboost.com/track/9948SCvUsjobDXHwTK597F3akNswIXv7Wd36iXv9iFvlFkD_bpP9OiaIAndspyWUpXLIBU7hDOHAGPTRDGufvlEj7"
+    "id": 96543,
+    "site_url": "https://www.betckey.com",
+    "goto_link": "https://app.partnerboost.com/track/a272T3cDecVGMacKxX_b3sqfKCRqciJK7rbFBPM6m2xt_ayrXC1di2bv8ZpCdI7beZYEb2vRVNWcl1?url=https%3A%2F%2Fwww.betckey.com"
   },
   {
-    "id": 203839,
-    "site_url": "https://skg.com/",
-    "goto_link": "https://app.partnerboost.com/track/df98R_bWXBlkSfVRakhWeZoWLKbYVaMeTCb4fwjymZkWZOUYeOjvGIjdAol6HW9ns3Oq8_bFcnzCvxRWQ_c"
-  },
-  {
-    "id": 203840,
-    "site_url": "https://imarku.net/",
-    "goto_link": "https://app.partnerboost.com/track/9307Rqa9rGLAO0V0RnuyqPQyK6x9DSL2HX0OeTE0x3ogEXqlfedJjWZ0xVhxhRkwBbeuXQcSTSe1pt_bQhJE_c"
-  },
-  {
-    "id": 203841,
+    "id": 139451,
     "site_url": "https://brainwavehz.com/",
-    "goto_link": "https://app.partnerboost.com/track/f7247KheGxpBk3HmB1IBSoS8l50v9et_aVkUMFZL6fAYHtKC3G41nIhJfRTQ3sCcVoNJPa7mogeKcY4a1NO7xJWDU"
+    "goto_link": "https://app.partnerboost.com/track/49c9rTA8mgvSpD6cOxXDI4T8qPH5V5apPjcRRrqzkptk2XSmDOvAtUDYUrPh1c1cpdCAwOoNLDtIOmB0?url=https%3A%2F%2Fbrainwavehz.com%2F"
+  },
+  {
+    "id": 88777,
+    "site_url": "https://imarku.net",
+    "goto_link": "https://app.partnerboost.com/track/210dwtqbUtUwOrDVX_bGm7wX_aATcrIPbx0RQBGVfFi_aCKAOJRwIYt1h07tDccaWpRlWIpD0Fr3Ng_c?url=https%3A%2F%2Fimarku.net"
+  },
+  {
+    "id": 137855,
+    "site_url": "https://www.innovarhome.com",
+    "goto_link": "https://app.partnerboost.com/track/4de8riBA51gVP_a43AXzp83YwOlk_bg5A2h9QcnYbWdWkTrwN0luFS58QPT0kKXyRQ2ntPKUMdKFVxWCfM?url=https%3A%2F%2Fwww.innovarhome.com"
+  },
+  {
+    "id": 94264,
+    "site_url": "https://www.skg.com/",
+    "goto_link": "https://app.partnerboost.com/track/7008FVywERLsOAAKY_bdOPeOoCTnh3xBdCgc6_ba_aOp0PZl4Wk_bpql6fKMK9g7EHsm6OLapEg_c?url=https%3A%2F%2Fwww.skg.com%2F"
+  },
+  {
+    "id": 139039,
+    "site_url": "https://shop.wiimhome.com",
+    "goto_link": "https://app.partnerboost.com/track/3755RWsptgHgr_b9G6Wm375v46B4iQQfMT0bMYBPyXAhCBLPVqigDh_ao9udFS6dfMO18J2y8PLWGEvQ_c_c?url=https%3A%2F%2Fshop.wiimhome.com"
+  },
+  {
+    "id": 139933,
+    "site_url": "https://www.walmart.com/brand/awolvision/10009153",
+    "goto_link": "https://app.partnerboost.com/track/fdffRm_absoN7hQ2wxFlXcOUoBGnVEUE_bbNCpsHzVNwrajLBgnci8fMUNWZ0iynrAbdoLNSTJ8qC7dsTwyhQ_c?url=https%3A%2F%2Fgoto.walmart.com%2Fc%2F5610446%2F3914905%2F52554%3Fveh%3Daff%26sharedid%3Dmpext_sid-101353594_ecid-bad87e72c40139c0e00ee468e30d5f23_adid-6d1cd96feb8528bdde2827bd68780b62_crid-ef3b046685e3c492fa82a9b9f6ce74ee_collections-brandshop-10009153%26u%3Dhttps%253A%252F%252Fwww.walmart.com%252Fbrand%252F10009153"
   }
 ]
